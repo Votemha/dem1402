@@ -1,11 +1,252 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мой цифровой путь</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(to bottom, #f0fdf4, #dcfce7, #bbf7d0);
+      color: #1f2937;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 0 20px;
+    }
+
+    /* Hero */
+    .hero {
+      height: 100vh;
+      background-image: linear-gradient(rgba(255,255,255,0.6), rgba(255,255,255,0.6)),
+        url('https://i.pinimg.com/1200x/60/7a/23/607a2357f94982116c675ac88b2abca3.jpg');
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .hero-content {
+      max-width: 700px;
+      animation: fadeUp 1.2s ease;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 20px;
+      margin-bottom: 30px;
+      color: #374151;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 28px;
+      background: #166534;
+      color: white;
+      text-decoration: none;
+      border-radius: 12px;
+      transition: 0.3s;
+      font-weight: 600;
+    }
+
+    .btn:hover {
+      background: #14532d;
+      transform: translateY(-2px);
+    }
+
+    /* Sections */
+    section {
+      padding: 80px 0;
+    }
+
+    h2 {
+      font-size: 32px;
+      margin-bottom: 20px;
+    }
+
+    .about {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.7);
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+      backdrop-filter: blur(6px);
+    }
+
+    /* Projects */
+    .projects {
+      background: #f0fdf4;
+      text-align: center;
+    }
+
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      margin-top: 40px;
+    }
+
+    .project-card {
+      background: white;
+      padding: 25px;
+      border-radius: 16px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+      transition: 0.3s;
+    }
+
+    .project-card:hover {
+      transform: translateY(-8px);
+    }
+
+    .project-card h3 {
+      margin-bottom: 10px;
+    }
+
+    .contact {
+      text-align: center;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      color: #6b7280;
+    }
+
+    /* Animations */
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(40px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Mobile */
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 32px;
+      }
+
+      .hero p {
+        font-size: 18px;
+      }
+
+      .about {
+        grid-template-columns: 1fr;
+      }
+    }
+
+  </style>
 </head>
 <body>
-    <p>пупупу</p>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Мой цифровой путь</h1>
+      <p>Создаю сайты, которые растут вместе с идеями — как поле под открытым небом.</p>
+      <a href="#projects" class="btn">Смотреть проекты</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section>
+    <div class="container about">
+      <div>
+        <h2>Обо мне</h2>
+        <p>
+          Я создаю современные сайты с атмосферой, минимализмом и продуманной структурой.
+          Каждый проект — это отдельный путь от идеи к реальному цифровому продукту.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Моя философия</h3>
+        <p>
+          Пространство. Спокойствие. Рост. Вдохновляюсь природой и создаю сайты,
+          которые ощущаются живыми.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="projects">
+    <div class="container">
+      <h2>Будущие проекты</h2>
+
+      <div class="project-grid">
+
+        <div class="project-card">
+          <h3>Проект 1</h3>
+          <p>Современный сайт с чистым дизайном и хорошим UX.</p>
+          <br>
+          <a href="#" class="btn">Подробнее</a>
+        </div>
+
+        <div class="project-card">
+          <h3>Проект 2</h3>
+          <p>Минималистичный лендинг с атмосферным стилем.</p>
+          <br>
+          <a href="#" class="btn">Подробнее</a>
+        </div>
+
+        <div class="project-card">
+          <h3>Проект 3</h3>
+          <p>Креативный веб-проект с уникальной концепцией.</p>
+          <br>
+          <a href="#" class="btn">Подробнее</a>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact">
+    <div class="container">
+      <h2>Связаться со мной</h2>
+      <p>Открыт для сотрудничества и новых проектов.</p>
+      <br>
+      <a href="mailto:your@email.com" class="btn">Написать мне</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © 2026 Мой Портфолио
+  </footer>
+
 </body>
 </html>
